@@ -88,14 +88,18 @@ const YEAR = 2026;
 
 // -------------------------------------------------------------
 //  Dato: hvor mange luker er åpne i dag (norsk tid)?
-//  For testing: legg til ?test=6 i adressen for å late som det er 6. desember.
-//  HUSK: sett TEST_MODE til false før kalenderen sendes!
+//  For testing: legg til ?test=6&k=<TEST_KEY> i adressen for å late som det er 6. desember.
+//  Uten riktig k= virker ikke testmodus, så kalenderen kan sendes med TEST_MODE på.
+//  Sett TEST_MODE til false for å skru av testing helt.
 // -------------------------------------------------------------
 const TEST_MODE = true;
+const TEST_KEY = 'liseberg5';
+const params = new URLSearchParams(location.search);
+const TEST_ON = TEST_MODE && params.get('k') === TEST_KEY;
 
 function unlockedDays() {
-  if (TEST_MODE) {
-    const t = parseInt(new URLSearchParams(location.search).get('test'), 10);
+  if (TEST_ON) {
+    const t = parseInt(params.get('test'), 10);
     if (t >= 0 && t <= 24) return t;
   }
   const parts = new Intl.DateTimeFormat('en-CA', {
@@ -385,10 +389,10 @@ window.addEventListener('hashchange', route);
 
 // -------------------------------------------------------------
 //  Kun for testing: knapper for å starte på nytt og vise løsningen.
-//  Vises bare når TEST_MODE er på og adressen har ?test=
+//  Vises bare når TEST_MODE er på og adressen har ?test=N&k=<TEST_KEY>
 //  Forsvinner automatisk når TEST_MODE settes til false.
 // -------------------------------------------------------------
-if (TEST_MODE && new URLSearchParams(location.search).has('test')) {
+if (TEST_ON && params.has('test')) {
   const bar = document.createElement('div');
   bar.className = 'test-bar';
   const reset = document.createElement('button');
