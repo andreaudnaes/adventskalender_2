@@ -1,0 +1,12 @@
+{
+  "name": "Adventskalender",
+  "short_name": "Adventskalender",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#341034",
+  "theme_color": "#341034",
+  "icons": [
+    { "src": "ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
