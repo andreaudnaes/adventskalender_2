@@ -4,11 +4,11 @@
 
 // Hvilket spill som ligger bak hver luke
 const GAMES = {
-  1: 'Wordle', 2: 'Cliffle', 3: 'Nonogram', 4: 'Pyralinks',
+  1: 'Wordle', 2: 'Cliffle', 3: 'Nonogram', 4: 'Wordle',
   5: 'Connections', 6: 'Strands', 7: 'Kryssord', 8: 'Fermi',
-  9: 'Wordle', 10: 'Cliffle', 11: 'Pyralinks', 12: 'Connections',
+  9: 'Wordle', 10: 'Cliffle', 11: 'Fermi', 12: 'Connections',
   13: 'Stort nonogram', 14: 'Strands', 15: 'Fermi', 16: 'Kryssord',
-  17: 'Pyralinks', 18: 'Wordle', 19: 'Cliffle', 20: 'Dobbel runde: Connections',
+  17: 'Cliffle', 18: 'Wordle', 19: 'Cliffle', 20: 'Dobbel runde: Connections',
   21: 'Nonogram', 22: 'Fermi', 23: 'Strands', 24: 'Finalen'
 };
 
@@ -74,7 +74,8 @@ const PUZZLES = {
   22: {
     type: 'fermi',
     data: 'eyJxdWVzdGlvbnMiOiBbeyJxIjogIkh2b3IgbWFuZ2UgZ2FuZ2VyIG3DpXR0ZSBkdSBicmV0dGV0IGV0IEE0LWFyayBww6UgbWlkdGVuIGZvciBhdCB0eWtrZWxzZW4gc2t1bGxlIG7DpSBoZWx0IHRpbCBtw6VuZW4/IiwgInNob3J0IjogIkJyZXR0ZSBhcmtldCB0aWwgbcOlbmVuIiwgImFuc3dlciI6IDQyLCAiYW5zd2VyVGV4dCI6ICI0MiBnYW5nZXIiLCAic291cmNlIjogIlV0cmVnbmluZzogZXQgYXJrIGVyIGNhLiAwLDEgbW0gdHlrdCwgb2cgdHlra2Vsc2VuIGRvYmxlcyBmb3IgaHZlciBicmV0dGluZy4gTcOlbmVuIGVyIDM4NCA0MDAga20gdW5uYS4iLCAiZmFjdCI6ICJFdHRlciAxMCBicmV0dGluZ2VyIGVyIGFya2V0IDEwIGNtIHR5a3QsIGV0dGVyIDMwIG92ZXIgMTAwIGttLCBvZyBldHRlciA0MiBuw6VyIGRldCBmb3JiaSBtw6VuZW4uIE9nIGphIOKAkyA0MiBlciBvZ3PDpSBzdmFyZXQgcMOlIGxpdmV0LCB1bml2ZXJzZXQgb2cgYWx0IGkgSGFpa2VyZW5zIGd1aWRlIHRpbCBnYWxha3NlbiDwn5iEIn0sIHsicSI6ICJIdm9yIG1hbmdlIEdvb2dsZS1zw7hrIGdqw7hyZXMgaSB2ZXJkZW4gaHZlciBkYWc/IiwgInNob3J0IjogIkdvb2dsZS1zw7hrIHBlciBkYWciLCAiYW5zd2VyIjogMTM3MDAwMDAwMDAuMCwgImFuc3dlclRleHQiOiAiY2EuIDE0IG1pbGxpYXJkZXIgc8O4ayIsICJzb3VyY2UiOiAiR29vZ2xlIChvdmVyIDUgYmlsbGlvbmVyIHPDuGsgaSDDpXJldCwgMjAyNSkiLCAiZmFjdCI6ICJEZXQgZXIgcnVuZHQgMTYwIDAwMCBzw7hrIGh2ZXJ0IGVuZXN0ZSBzZWt1bmQuIn0sIHsicSI6ICJIdm9yIG1hbmdlIG1lbm5lc2tlciBoYXIgbGV2ZCBww6Ugam9yZGEgbm9lbnNpbm5lPyIsICJzaG9ydCI6ICJNZW5uZXNrZXIgc29tIGhhciBsZXZkIiwgImFuc3dlciI6IDExNzAwMDAwMDAwMC4wLCAiYW5zd2VyVGV4dCI6ICJjYS4gMTE3IG1pbGxpYXJkZXIiLCAic291cmNlIjogIlBvcHVsYXRpb24gUmVmZXJlbmNlIEJ1cmVhdSIsICJmYWN0IjogIkRldCBiZXR5ciBhdCBydW5kdCA3ICUgYXYgYWxsZSBtZW5uZXNrZXIgc29tIG5vZW4gZ2FuZyBlciBmw7hkdCwgbGV2ZXIgaSBkYWcuIn1dfQ=='
-  }
+  },
+  4: { type: 'ordgjetting', answer: 'UklCQkU=' }
 };
 
 // Belønningen som vises når luken er løst.
