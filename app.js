@@ -4,8 +4,8 @@
 
 // Hvilket spill som ligger bak hver luke
 const GAMES = {
-  1: 'Wordle', 2: 'Cliffle', 3: 'Connections', 4: 'Pyralinks',
-  5: 'Nonogram', 6: 'Strands', 7: 'Kryssord', 8: 'Fermi',
+  1: 'Wordle', 2: 'Cliffle', 3: 'Nonogram', 4: 'Pyralinks',
+  5: 'Connections', 6: 'Strands', 7: 'Kryssord', 8: 'Fermi',
   9: 'Wordle', 10: 'Cliffle', 11: 'Pyralinks', 12: 'Connections',
   13: 'Stort nonogram', 14: 'Strands', 15: 'Fermi', 16: 'Kryssord',
   17: 'Pyralinks', 18: 'Wordle', 19: 'Cliffle', 20: 'Dobbel runde: Connections',
@@ -27,7 +27,7 @@ const LAYOUT = [
 // Innholdet i hver luke. Svarene er kodet (base64) så de ikke står i klartekst.
 const PUZZLES = {
   1: { type: 'ordgjetting', answer: 'S0FLQU8=' },
-  5: {
+  3: {
     type: 'nonogram',
     data: 'WyIuLi4uLi5BQUEuLi4uLi4iLCAiLi4uLlJSUlJSUlIuLi4uIiwgIi4uQlIuLi5TLi4uUkUuLiIsICIuQkJSUy4uUy4uU1JFRS4iLCAiLi5SLi5TLlMuUy4uUi4uIiwgIi5SLi4uLlNIUy4uLi5SLiIsICJGUlNTU1NISEhTU1NTUkQiLCAiRlIuLi4uU0hTLi4uLlJEIiwgIi5SLi4uLkxTTC4uLi5SLiIsICIuLlIuLkwuUy5MLi5SLi4iLCAiLktLUi5MLlMuTC5STU0uIiwgIi5LS1JMLi5TLi5MUk1NLiIsICIuLi5MUlJSUlJSUkwuLi4iLCAiLi5MLi4uTk5OLi4uTC4uIiwgIkdHR0dHR0dHR0dHR0dHRyJd',
     colors: {
@@ -80,7 +80,7 @@ const PUZZLES = {
 // Belønningen som vises når luken er løst.
 // Alle luker får «Du klarte det ★». Legg til en luke her for å ha en ekstra tekst under.
 const REWARDS = {
-  5: { text: 'Pariserhjulet i Liseberg' }
+  3: { text: 'Pariserhjulet i Liseberg' }
 };
 
 const TONES = ['#521C50', '#4B1949', '#5A2058'];
