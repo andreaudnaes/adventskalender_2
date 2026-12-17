@@ -8,7 +8,7 @@ const GAMES = {
   5: 'Strands', 6: 'Connections', 7: 'Wordle', 8: 'Cliffle',
   9: 'Nonogram', 10: 'Fermi', 11: 'Strands', 12: 'Connections',
   13: 'Cliffle', 14: 'Wordle', 15: 'Fermi', 16: 'Strands',
-  17: 'Connections', 18: 'Stort nonogram', 19: 'Cliffle', 20: 'Fermi',
+  17: 'Connections', 18: 'Nonogram', 19: 'Cliffle', 20: 'Fermi',
   21: 'Wordle', 22: 'Strands', 23: 'Connections', 24: 'Finalen'
 };
 
@@ -106,6 +106,20 @@ const PUZZLES = {
   17: {
     type: 'connies',
     data: 'W3sidGl0bGUiOiJIYXIgbsOlbGVyIiwiY29sb3IiOiIjOUNDOThBIiwid29yZHMiOlsiR3JhbiIsIktvbXBhc3MiLCJQaW5uc3ZpbiIsIkdyYW1tb2ZvbiJdfSx7InRpdGxlIjoiU2pha2ticmlra2VyIiwiY29sb3IiOiIjRThDNzY2Iiwid29yZHMiOlsiVMOlcm4iLCJMw7hwZXIiLCJCb25kZSIsIktvbmdlIl19LHsidGl0bGUiOiJLYW4gc3TDpSBmb3JhbiAtZmlzayIsImNvbG9yIjoiIzlEQkVFNiIsIndvcmRzIjpbIkx1dGUiLCJHdWxsIiwiU3ZlcmQiLCJUw7hyciJdfSx7InRpdGxlIjoiQmxpciBldCBkeXIgbsOlciBkdSB0YXIgYm9ydCBmw7hyc3RlIGJva3N0YXYiLCJjb2xvciI6IiNDM0E2RTAiLCJ3b3JkcyI6WyJCcmV2IiwiQsOlbCIsIlNrYXR0IiwiSGVsZyJdfV0='
+  },
+  18: {
+    "type": "nonogram",
+    "data": "WyIuUy4uLi4uWS4uLi4uLi4iLCIuLi4uLi5ZWVkuLlMuUy4iLCIuLi4uLi4uWS4uLi4uLi4iLCIuLi4uLi5HR0cuLi4uLi4iLCIuLi4uLkdSR0dHLi4uUy4iLCIuLi4uR0dHR0JXRy4uLi4iLCIuUy4uLkdXR0dHLi4uLi4iLCIuLi4uR0dHWUdSRy4uUy4iLCIuLi5HQkdXR0dHV0cuLi4iLCIuUy4uR0dSR0dCRy4uUy4iLCIuLi5HV0dHR1dHUkcuLi4iLCIuLkdHWUdHUkdHR1dHLi4iLCIuUlJZUlIuVC4uQkJXQi4iLCIuWVlZWVlQWVAuV1dXVy4iLCIuUlJZUlJQWVAuQkJXQi4iXQ==",
+    "colors": {
+      "Y": "#F2C230",
+      "G": "#2E8B57",
+      "R": "#D23A3A",
+      "B": "#3A6FD8",
+      "W": "#C9CED8",
+      "P": "#9B59B6",
+      "T": "#7A4A2A",
+      "S": "#FFE9A3"
+    }
   },
   19: {
     type: 'cliffle',
